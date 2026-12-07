@@ -166,19 +166,35 @@
         <figcaption><strong>Laid out like an email.</strong> Dictate into an email body, such as a Gmail-style compose field, and the greeting sits on its own line, the body is split into paragraphs, and a sign-off you say, like “thanks, Sam,” lands as the signature. An email layout toggle turns it off.</figcaption>
       </figure>
       <figure class="card">
-        <div class="shot shot-flat bench">
+        <div class="shot shot-flat bench" role="img" aria-label="Example of the Benchmark tab. Your recordings has a Record button. Two models show an accuracy range, and one says Too close to call. Real use lists a corrected dictation labelled Drafted by a model. Sample scores only.">
           <div class="bench-top">
             <p class="bench-title">Benchmark</p>
             <p class="bench-where">On this Mac</p>
           </div>
-          <div class="bench-metrics">
-            <div><span>Accuracy</span><b>—</b></div>
-            <div><span>Speed</span><b>—</b></div>
-            <div><span>Last run</span><b>—</b></div>
+          <div class="bench-rec">
+            <p class="bench-kicker">Your recordings</p>
+            <span class="bench-record">Record…</span>
           </div>
-          <p class="bench-wait">12 of about 30 corrected clips. <b>18 more</b> to rank.</p>
+          <div class="bench-rank">
+            <div class="bench-row">
+              <span class="bench-model">Model in use</span>
+              <span class="bench-meta"><span class="bench-range">96–98%</span></span>
+            </div>
+            <div class="bench-row">
+              <span class="bench-model">Model A</span>
+              <span class="bench-meta"><span class="bench-range">94–97%</span><span class="bench-tag">Too close to call</span></span>
+            </div>
+          </div>
+          <div class="bench-real">
+            <p class="bench-kicker">Real use</p>
+            <div class="bench-row">
+              <span class="bench-model">A corrected dictation</span>
+              <span class="bench-draft">Drafted by a model</span>
+            </div>
+          </div>
+          <p class="bench-example">Example scores</p>
         </div>
-        <figcaption><strong>A private leaderboard.</strong> The Benchmark tab in Settings scores speech models on your own corrected dictations, entirely on your Mac. It shows accuracy, speed, and when it last ran. It ranks only once there are enough clips, about 30, and says how many more are needed.</figcaption>
+        <figcaption><strong>A private leaderboard.</strong> The Benchmark tab in Settings ranks speech models on short scripts you read aloud, entirely on your Mac. Record… in Your recordings captures each one, and the script is the answer key. Each model gets an accuracy range, a 95% confidence range, compared with the model you use now. When the difference is not clear, it says Too close to call. Corrected dictations from History show separately as Real use, labelled as drafted by a model, and they do not change the ranking. The numbers shown are an example.</figcaption>
       </figure>
     </div>
     <div class="wrap">
