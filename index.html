@@ -95,7 +95,7 @@
     <div class="wrap narrow center">
       <p class="eyebrow">Dictation</p>
       <h2>Hold fn. Talk. It types.</h2>
-      <p class="body">Works in any text field, in any app. Let go, and your words land at the cursor, with filler removed and punctuation in place. Other audio on the MacBook speakers is lowered while you dictate, and comes back right after your text is pasted, so the paste is never interrupted by sound fading back in. On AirPods and other Bluetooth headsets, the first press records your voice, not silence. The mic is prepared at launch, without turning on, so the first press starts quicker and no mic indicator shows while idle. The mic stays ready between presses, so the first sound is captured about 15 ms sooner. During a call, if the Mac switches the mic to a multi-channel input, dictation follows the channel your voice is on, so it stays audible.</p>
+      <p class="body">Works in any text field, in any app. Let go, and your words land at the cursor, with filler removed and punctuation in place. Other audio on the MacBook speakers is lowered while you dictate, and comes back right after your text is pasted, so the paste is never interrupted by sound fading back in. On AirPods and other Bluetooth headsets, the first press records your voice, not silence. The mic is prepared at launch, without turning on, so the first press starts quicker and no mic indicator shows while idle. The mic stays ready between presses, so the first sound is captured about 15 ms sooner. Holding fn opens the microphone at key-down, and the dictation pill is ready as soon as the audio input’s first render cycle starts, instead of waiting for the first 100–170 ms buffer, so the start is noticeably quicker on AirPods and the built-in mic. During a call, if the Mac switches the mic to a multi-channel input, dictation follows the channel your voice is on, so it stays audible.</p>
     </div>
     <div class="wrap grid-2">
       <figure class="card">
@@ -195,6 +195,31 @@
           <p class="bench-example">Example scores</p>
         </div>
         <figcaption><strong>A private leaderboard.</strong> The Benchmark tab in Settings ranks speech models on short scripts you read aloud, entirely on your Mac. Record… in Your recordings captures each one, and the script is the answer key. Each model gets an accuracy range, a 95% confidence range, compared with the model you use now. When the difference is not clear, it says Too close to call. Corrected dictations from History show separately as Real use, labelled as drafted by a model, and they do not change the ranking. The numbers shown are an example.</figcaption>
+      </figure>
+      <figure class="card">
+        <div class="shot shot-flat speed" role="img" aria-label="Illustration of Settings, Speed. Keep-warm while holding the key is active for Nano GPU and Parakeet. Transcribe during pauses is active for Nano GPU. A model such as Cohere Transcribe 2.0 on the Neural Engine skips a switch that would not help, and Settings explains why. Illustration only.">
+          <div class="speed-top">
+            <p class="speed-title">Speed</p>
+            <p class="speed-where">Settings</p>
+          </div>
+          <div class="speed-row">
+            <div>
+              <p class="speed-name">Keep-warm while holding the key</p>
+              <p class="speed-sub">Nano GPU and Parakeet</p>
+            </div>
+            <span class="switch on" aria-hidden="true"></span>
+          </div>
+          <div class="speed-row">
+            <div>
+              <p class="speed-name">Transcribe during pauses</p>
+              <p class="speed-sub">Nano GPU</p>
+            </div>
+            <span class="switch on" aria-hidden="true"></span>
+          </div>
+          <p class="speed-note">Cohere Transcribe 2.0 on the Neural Engine skips a switch that would not help.</p>
+          <p class="speed-example">Illustration</p>
+        </div>
+        <figcaption><strong>Stays quick when you let go.</strong> Settings → Speed has two switches that keep local dictation fast without trading accuracy. Keep-warm while holding the key is active for Nano GPU and Parakeet, so release-to-text stays quick even after idle time. Transcribe during pauses is active for Nano GPU: it decodes during natural pauses while you speak and reuses that text as soon as you let go. A model where a switch does not help, such as Cohere Transcribe 2.0 on the Neural Engine, skips it and shows a short note explaining why.</figcaption>
       </figure>
     </div>
     <div class="wrap">
